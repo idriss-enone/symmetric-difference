@@ -9,3 +9,6 @@ function diffArray(arr1,arr2){
         ...arr2.filter(value => !arr1.includes(value))
     ]
 }
+
+console.log(diffArray(["pen", "book"], ["book", "pencil", "notebook"]));
+console.log(diffArray(["diamond", "stick", "apple"],["stick", "emerald", "bread"]));
