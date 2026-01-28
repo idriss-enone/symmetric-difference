@@ -1,3 +1,11 @@
 function diffArray(arr1,arr2){
-    //Implement TODO
+    const diffSym1 = arr1.filter(value => !arr2.includes(value));
+    const diffSym2 = arr2.filter(value => !arr1.includes(value));
+    
+    return diffSym1.concat(diffSym2);
+    
+    return [
+        ...arr1.filter(value => !arr2.includes(value)),
+        ...arr2.filter(value => !arr1.includes(value))
+    ]
 }
